@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0B0B0F;
+    color:white;
+    padding:20px;
+}
+
+.header{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+#backBtn{
+    background:none;
+    border:none;
+    color:#FFD54A;
+    font-size:28px;
+    cursor:pointer;
+}
+
+#subjectName{
+    color:#FFD54A;
+    font-size:30px;
+}
+
+.addChapterBox{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+#chapterInput{
+    padding:15px;
+    border-radius:14px;
+    border:1px solid rgba(255,213,74,.2);
+    background:#18181D;
+    color:white;
+    font-size:18px;
+    outline:none;
+}
+
+#addChapterBtn{
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#FFD54A,#FF9F1C);
+    color:#111;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.chapter-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,213,74,.2);
+    border-radius:18px;
+    padding:16px;
+    margin-bottom:15px;
+}
+
+.chapter-title{
+    font-size:20px;
+    color:#FFD54A;
+}
+
+.chapter-actions{
+    display:flex;
+    gap:10px;
+}
+
+.chapter-actions button{
+    border:none;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.doneBtn{
+    background:#4CAF50;
+    color:white;
+}
+
+.deleteBtn{
+    background:#ff4d4d;
+    color:white;
+}

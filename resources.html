@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resources | Warrior Study OS</title>
+
+<link rel="stylesheet" href="resources.css">
+
+</head>
+<body>
+
+<header class="header">
+
+<button id="backBtn">⬅</button>
+
+<h1>🔒 Resource Lock</h1>
+
+</header>
+
+<div class="container">
+
+<select id="subjectSelect">
+    <option value="">Select Subject</option>
+</select>
+
+<select id="resourceSelect">
+    <option value="">Select Resource</option>
+    <option>NCERT</option>
+    <option>PW Batch</option>
+    <option>Notes</option>
+    <option>YouTube</option>
+    <option>Custom Book</option>
+</select>
+
+<button id="lockBtn">
+🔒 Lock Resource
+</button>
+
+<div class="status-card">
+
+<h2>Status</h2>
+
+<p id="statusText">
+No Resource Locked
+</p>
+
+</div>
+
+</div>
+<div id="resourceProgress"></div>
+<script src="resources.js"></script>
+
+</body>
+</html>

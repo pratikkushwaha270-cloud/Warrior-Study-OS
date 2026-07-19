@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Warrior Study OS</title>
+
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>⚔ Warrior Study OS</h1>
+
+<p id="greeting">Hello, Warrior 👋</p>
+<div class="battle-plan">
+
+    <h2>⚔ Today's Battle Plan</h2>
+
+    <p id="battleRevision">🔄 Revisions : 0</p>
+
+    <p id="battleChapters">📚 Chapters : 0 / 3</p>
+
+    <p id="battleHours">⏱ Study : 0 / 8 hrs</p>
+
+    <div class="battle-progress">
+
+        <div id="battleFill"></div>
+
+    </div>
+
+    <p id="battlePercent">0% Mission Complete</p>
+
+</div>
+</header>
+<section class="warrior-status">
+
+<h2>⚔️ Warrior Status</h2>
+
+<h3 id="rankName">Recruit</h3>
+
+<p>Level <span id="level">1</span></p>
+
+<div class="xp-bar">
+    <div id="xpFill"></div>
+</div>
+
+<p><span id="xpText">0 / 100 XP</span></p>
+
+</section>
+<main>
+
+<div class="card score">
+
+<h2>🔥 Discipline Score</h2>
+
+<h1 id="disciplineScore">0</h1>
+
+<p>Stay consistent every day.</p>
+
+</div>
+
+<div class="card">
+
+<h2>📊 Study Progress</h2>
+
+<p>📚 Subjects : <span id="subjectCount">0</span></p>
+
+<p>📖 Chapters : <span id="chapterCount">0</span></p>
+
+<p>✅ Completed : <span id="completedCount">0</span></p>
+
+<p>🎯 Progress : <span id="progressPercent">0%</span></p>
+
+<div class="progress-box">
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+</div>
+
+</div>
+
+
+
+<div class="mission-header">
+
+<h2>🎯 Today's Mission</h2>
+  <div class="date-box">
+    <span id="todayDay"><</span>
+    <span id="todayDate"></span>
+  </div>
+  
+</div>
+  <div class="card">
+
+    <h2>📅 Today's Revisions</h2>
+
+    <div id="todayRevisionBox">
+
+        <p>No Revision Today 🎉</p>
+
+    </div>
+
+    <button class="btn" id="openCalendarBtn">
+        Open Calendar
+    </button>
+
+  </div>
+<p>📖 Study Hours :
+<span id="studyHours">0</span> /
+<span id="targetHours">8</span> hrs
+</p>
+
+<p>📚 Chapters :
+<span id="todayChapters">0</span> /
+<span id="targetChapters">3</span>
+</p>
+
+<p>🔄 Revision :
+<span id="todayRevision">0</span> /
+<span id="targetRevision">2</span>
+</p>
+
+<button class="btn" id="missionBtn">
+Continue Study
+</button>
+
+</div>
+
+</main>
+<div class="quick-actions">
+
+<div class="action-card" id="subjectsBtn">
+    <div class="icon">📚</div>
+    <h3>Subjects</h3>
+</div>
+
+<div class="action-card" id="revisionBtn">
+    <div class="icon">🔄</div>
+    <h3>Revision</h3>
+</div>
+
+<div class="action-card" id="resourceBtn">
+<div class="icon">🔒</div>
+<h3>Resources</h3>
+</div>
+
+<div class="action-card" id="analyticsBtn">
+<div class="icon">📊</div>
+<h3>Analytics</h3>
+</div>
+
+  <div class="action-card" id="timerBtn">
+    <div class="icon">⏱️</div>
+    <h3>Focus Timer</h3>
+  </div>
+
+<div class="action-card" id="calendarBtn">
+    <div class="icon">📅</div>
+    <h3>Calendar</h3>
+</div>
+
+<div class="action-card full-width" id="settingsBtn">
+<div class="icon">⚙️</div>
+<h3>Settings</h3>
+</div>
+  
+</div>
+<script src="dashboard.js"></script>
+<div id="popup" class="popup hidden">
+
+    
+
+</div>
+</body>
+</html>

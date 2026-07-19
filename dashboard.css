@@ -1,0 +1,310 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0B0B0F;
+    color:white;
+    padding:20px;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#FFD54A;
+    font-size:34px;
+}
+
+.header p{
+    color:#BBBBBB;
+    margin-top:8px;
+}
+
+.card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,213,74,.20);
+    border-radius:22px;
+    padding:22px;
+    margin-bottom:20px;
+    backdrop-filter:blur(12px);
+    box-shadow:0 0 18px rgba(255,213,74,.12);
+}
+
+.card h2{
+    color:#FFD54A;
+    margin-bottom:15px;
+}
+
+.score{
+    text-align:center;
+}
+
+.score h1{
+    font-size:70px;
+    color:#FFD54A;
+    margin:10px 0;
+}
+
+.card p{
+    font-size:18px;
+    margin:12px 0;
+    color:#EAEAEA;
+}
+
+.btn{
+    width:100%;
+    margin-top:20px;
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#FFD54A,#FF9F1C);
+    color:#111;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 25px rgba(255,213,74,.5);
+}
+.quick-actions{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+margin-top:25px;
+}
+
+.action-card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,213,74,.18);
+border-radius:18px;
+padding:22px;
+text-align:center;
+transition:.3s;
+cursor:pointer;
+}
+
+.action-card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 25px rgba(255,213,74,.35);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:12px;
+}
+
+.action-card h3{
+color:#FFD54A;
+font-size:20px;
+}
+.progress-box{
+margin-top:15px;
+}
+
+.progress-bar{
+width:100%;
+height:18px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+#progressFill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#FFD54A,#FF9F1C);
+border-radius:20px;
+transition:.5s;
+}
+.warrior-status{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,213,74,.2);
+border-radius:22px;
+padding:20px;
+margin-bottom:20px;
+text-align:center;
+}
+
+.warrior-status h2{
+color:#FFD54A;
+margin-bottom:10px;
+}
+
+.warrior-status h3{
+font-size:28px;
+color:white;
+margin-bottom:10px;
+}
+
+.xp-bar{
+width:100%;
+height:16px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+margin:15px 0;
+}
+
+#xpFill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#FFD54A,#FF9F1C);
+transition:.5s;
+}
+.popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.hidden{
+    display:none;
+}
+
+.popup-box{
+    width:90%;
+    max-width:320px;
+    background:#111;
+    border:2px solid #FFD54A;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 25px rgba(255,213,74,.4);
+}
+
+.popup-box h2{
+    color:#FFD54A;
+    margin-bottom:15px;
+}
+
+.popup-box{
+
+    width:90%;
+    max-width:340px;
+    background:#161b22;
+    border:1px solid rgba(255,213,74,.35);
+    border-radius:22px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.45);
+
+}
+
+.popup-box button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#FFD54A,#FF9F1C);
+    font-weight:bold;
+    cursor:pointer;
+}
+.mission-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.date-box{
+
+    text-align:right;
+    background:#1e1e1e;
+    padding:10px 16px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 4px 10px rgba(0,0,0,.25);
+
+}
+
+#todayDay{
+    display:block;
+    color:#FFD54F;
+    font-size:16px;
+    font-weight:bold;
+}
+
+#todayDate{
+    display:block;
+    color:#ccc;
+    font-size:13px;
+}
+.battle-plan{
+
+    background:linear-gradient(135deg,#1f2937,#111827);
+    margin:20px;
+    padding:22px;
+    border-radius:20px;
+    border:1px solid rgba(255,152,0,.35);
+    box-shadow:0 8px 24px rgba(255,152,0,.18);
+    transition:.3s;
+
+}
+
+.battle-plan:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 12px 30px rgba(255,152,0,.28);
+
+}
+
+.battle-plan h2{
+
+    color:#ff9800;
+    margin-bottom:15px;
+
+}
+
+.battle-plan p{
+
+    margin:8px 0;
+
+}
+
+.battle-progress{
+
+    width:100%;
+    height:12px;
+    background:#333;
+    border-radius:10px;
+    overflow:hidden;
+    margin-top:15px;
+
+}
+
+#battleFill{
+
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#FFD54F,#FF9800);
+    border-radius:10px;
+    transition:width .8s ease;
+
+}
+
+#battlePercent{
+
+    text-align:center;
+    margin-top:10px;
+    font-weight:bold;
+
+}
+.full-width{
+    grid-column:1 / -1;
+}

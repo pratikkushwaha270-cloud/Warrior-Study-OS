@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Focus Timer | Warrior Study OS</title>
+
+<link rel="stylesheet" href="timer.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<button id="backBtn">⬅</button>
+
+<h1>⏱️ Focus Timer</h1>
+
+</header>
+
+<div class="container">
+
+<div class="timer-card">
+
+<h2 id="timer">25:00</h2>
+
+<div class="buttons">
+
+<button id="startBtn">▶ Start</button>
+
+<button id="pauseBtn">⏸ Pause</button>
+
+<button id="resetBtn">🔄 Reset</button>
+
+</div>
+
+<h3>Choose Mode</h3>
+
+<div class="modes">
+
+<button class="modeBtn" data-time="25">25 Min</button>
+
+<button class="modeBtn" data-time="50">50 Min</button>
+
+<button class="modeBtn" data-time="90">90 Min</button>
+
+</div>
+
+</div>
+
+<div class="stats-card">
+
+<h2>📊 Today's Focus</h2>
+
+<p>⚔ Sessions : <span id="sessionCount">0</span></p>
+
+<p>⏱ Focus Time : <span id="focusTime">0</span> min</p>
+
+</div>
+
+</div>
+
+<script src="timer.js"></script>
+
+</body>
+</html>

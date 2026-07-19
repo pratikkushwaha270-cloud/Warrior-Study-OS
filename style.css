@@ -1,0 +1,270 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    margin:0;
+    background:
+    radial-gradient(circle at top,#2b1d00 0%,#0b0b0f 45%,#050505 100%);
+    color:white;
+    min-height:100vh;
+    display:flex;
+  flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    overflow-x:hidden;
+}
+.hero{
+    text-align:center;
+    width:90%;
+    max-width:450px;
+}
+
+.logo{
+    width:240px;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 35px rgba(255,180,0,.5));
+}
+
+h1{
+    font-size:42px;
+    color:#D4AF37;
+    font-weight:bold;
+    margin-bottom:12px;
+}
+
+h2{
+    font-size:28px;
+    line-height:1.4;
+    margin-bottom:18px;
+}
+
+p{
+    color:#BDBDBD;
+    font-size:17px;
+    margin-bottom:35px;
+}
+
+button{
+    background:linear-gradient(135deg,#FFD700,#FF9F1C);
+    color:#111;
+    border:none;
+    padding:18px 45px;
+    border-radius:50px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 0 35px rgba(255,180,0,.5);
+}
+
+button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 45px rgba(255,180,0,.8);
+}
+.features{
+    width:90%;
+    max-width:900px;
+    margin:120px auto;
+}
+
+.features h2{
+    text-align:center;
+    color:#D4AF37;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.feature-card{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,215,0,.15);
+
+    border-radius:20px;
+
+    padding:22px;
+
+    margin-bottom:20px;
+
+    backdrop-filter:blur(10px);
+
+    transition:.35s;
+
+  .feature-card{
+    cursor:pointer;
+    transition:.25s;
+}
+
+.feature-card:hover{
+    transform:translateY(-4px);
+}
+
+.feature-card:active{
+    transform:scale(.97);
+}
+}
+
+.feature-card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 25px rgba(255,180,0,.25);
+
+border-color:#D4AF37;
+
+}
+
+.feature-card span{
+
+font-size:40px;
+
+}
+
+.feature-card h3{
+
+margin:0;
+
+font-size:24px;
+
+color:white;
+
+}
+
+.feature-card p{
+
+margin-top:8px;
+
+color:#cfcfcf;
+
+}
+.journey{
+    width:90%;
+    max-width:700px;
+    margin:120px auto;
+    text-align:center;
+}
+
+.journey h2{
+    color:#D4AF37;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.step{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(212,175,55,.25);
+    border-radius:18px;
+    padding:18px;
+    font-size:24px;
+    margin:15px auto;
+    width:90%;
+    transition:.35s;
+    backdrop-filter:blur(10px);
+}
+
+.step:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 25px rgba(212,175,55,.35);
+}
+
+.line{
+    width:4px;
+    height:40px;
+    background:linear-gradient(#D4AF37,#FFB000);
+    margin:auto;
+    border-radius:10px;
+}
+.problems{
+    width:90%;
+    max-width:700px;
+    margin:80px auto;
+    text-align:center;
+}
+
+.problems h2{
+    font-size:42px;
+    color:#fff;
+    margin-bottom:40px;
+}
+
+.problem-card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:22px;
+    margin:18px 0;
+    font-size:28px;
+    color:white;
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 20px rgba(255,180,0,.18);
+    transition:.3s;
+}
+
+.problem-card:hover{
+    transform:scale(1.03);
+    border-color:#ffb400;
+    box-shadow:0 0 30px rgba(255,180,0,.45);
+}
+
+.solution{
+    margin-top:35px;
+    font-size:26px;
+    color:#ffcf4d;
+    font-weight:bold;
+}
+.levels{
+width:90%;
+max-width:700px;
+margin:120px auto;
+text-align:center;
+}
+
+.levels h2{
+font-size:42px;
+color:#FFD54A;
+margin-bottom:50px;
+}
+
+.level{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,212,74,.25);
+padding:30px;
+border-radius:20px;
+margin:15px 0;
+backdrop-filter:blur(12px);
+transition:.3s;
+}
+
+.level:hover{
+transform:scale(1.03);
+box-shadow:0 0 30px rgba(255,212,74,.35);
+}
+
+.level span{
+font-size:45px;
+display:block;
+margin-bottom:10px;
+}
+
+.level h3{
+font-size:30px;
+margin-bottom:10px;
+color:#FFD54A;
+}
+
+.level p{
+font-size:18px;
+color:#ddd;
+}
+
+.arrow{
+font-size:30px;
+color:#FFD54A;
+margin:10px 0;
+}

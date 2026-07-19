@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Analytics | Warrior Study OS</title>
+
+<link rel="stylesheet" href="analytics.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<button id="backBtn">⬅</button>
+
+<h1>📊 Analytics</h1>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🔥 Overall Performance</h2>
+
+<p>📚 Subjects :
+<span id="totalSubjects">0</span></p>
+
+<p>📖 Chapters :
+<span id="totalChapters">0</span></p>
+
+<p>✅ Completed :
+<span id="completedChapters">0</span></p>
+
+<p>🎯 Progress :
+<span id="progressPercent">0%</span></p>
+
+</div>
+
+<div class="card">
+
+<h2>⚔ Warrior Stats</h2>
+
+<p>🏅 Rank :
+<span id="rank">Recruit</span></p>
+
+<p>⭐ Level :
+<span id="level">1</span></p>
+
+<p>✨ XP :
+<span id="xp">0</span></p>
+
+</div>
+
+<div class="card">
+
+<h2>🔄 Revision Stats</h2>
+
+<p>📅 Today's Revision :
+<span id="todayRevision">0</span></p>
+
+<p>⏳ Upcoming :
+<span id="upcomingRevision">0</span></p>
+
+<p>🏆 Completed :
+<span id="completedRevision">0</span></p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Today's Mission</h2>
+
+<p>📖 Study Hours :
+<span id="studyHours">0</span></p>
+
+<p>📚 Chapters :
+<span id="todayChapters">0</span></p>
+
+<p>🔄 Revision :
+<span id="todayMissionRevision">0</span></p>
+
+</div>
+
+<div class="card">
+
+<h2>🔥 Daily Streak</h2>
+
+<p>🔥 Current Streak :
+<span id="currentStreak">0</span> Days</p>
+
+<p>🏆 Best Streak :
+<span id="bestStreak">0</span> Days</p>
+
+</div>
+  
+</div>
+<div class="card">
+
+<h2>📚 Subject Wise Progress</h2>
+
+<div id="subjectProgressList"></div>
+
+</div>
+
+  <div class="card commander-card">
+
+<h2>⚔️ Command Center</h2>
+
+<h3 id="priorityStatus">Loading...</h3>
+
+<p id="focusSubject"></p>
+
+<p id="commanderReason"></p>
+
+<p id="resourceAdvice"></p>
+
+<p id="commanderMission"></p>
+
+<p id="warriorQuote"></p>
+  </div>
+  
+<script src="analytics.js"></script>
+
+</body>
+
+</html>
